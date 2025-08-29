@@ -22,6 +22,7 @@ export default function Forecastdaily() {
           5 Day ForeCast
         </h1>
       </div>
+      {/*Create a list card to show data */}
       <div className="z-10  flex items-center justify-center mt-5 ">
         <div className="shadow-md w-11/12 max-w-7xl mb-2">
           <div className="h-auto">
@@ -40,28 +41,33 @@ export default function Forecastdaily() {
                   return (
                     <div
                       key={index}
-                      // p-4 flex flex-col items-center justify-center text-white shadow rounded-lg bg-black/40 backdrop-blur-md
                       className="p-2 flex flex-col items-center justify-center text-white shadow rounded-lg bg-black/40 backdrop-blur-md min-h-[220px] text-center"
                     >
+                      {/* Day Name*/}
                       <div className="font-bold text-xl mb-1">
                         <span>{dayName}</span>
                       </div>
+                      {/* Icon */}
                       <div className="text-5xl mb-2">
                         <img
                           src={`https://openweathermap.org/img/wn/${items.weather[0].icon}@2x.png`}
                           alt={items.weather[0].description}
                           className="w-16 h-16"
                         />
+                        {/*Tempreture */}
                       </div>
                       <div className="text-xl mb-2">
                         <p>{items.main.temp}°C</p>
                       </div>
+                      {/* Month And Day*/}
                       <div className="text-xl mb-2">
                         <p>{dayMonth}</p>
                       </div>
+                      {/* Humidity*/}
                       <div className="">
                         <p>Humi : {items.main.humidity} %</p>
                       </div>
+                      {/*wind */}
                       <div className="">
                         <p>
                           Wind :
@@ -69,15 +75,16 @@ export default function Forecastdaily() {
                           km/h
                         </p>
                       </div>
+                      {/*Rain */}
                       <div className="">
                         <p>
-                          Rain : {" "}
+                          Rain :{" "}
                           {items.rain
                             ? (items.rain["3h"] || items.rain["1h"]) + " mm"
                             : "No Rain"}
                         </p>
                       </div>
-
+                      {/* Description*/}
                       <div className="text-xl">
                         <p>{items.weather[0].description}</p>
                       </div>

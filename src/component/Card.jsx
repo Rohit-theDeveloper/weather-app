@@ -12,15 +12,17 @@ export default function Card() {
 
   return (
     <>
-              <div className="mt-5"> 
-                <h1 className="font-bold lg:text-5xl shadow-md font-mono sm:text-2xl md:text-3xl bg-blak/40"> Find Weather of City</h1>
-              </div>
+      <div className="mt-5">
+        <h1 className="font-bold lg:text-5xl shadow-md font-mono sm:text-2xl md:text-3xl bg-blak/40">
+          {" "}
+          Find Weather of City
+        </h1>
+      </div>
       <div className=" z-10 inset-0 flex items-center justify-center mt-4 ">
-        
-      {/* card container*/}
+        {/* card container*/}
         <div className="w-11/12 max-w-xl text-white p-5 rounded-lg border-2 border-gray-500  bg-black/50 backdrop-blur-md  flex flex-col">
-         {/*Search box */}
-        
+          {/*Search box */}
+
           <div className="border-2 rounded-3xl px-2 py-1 border-gray-400 bg-black/50 opacity-0.6   ">
             <div className="flex flex-row items-center">
               <input
@@ -48,7 +50,11 @@ export default function Card() {
           {/* for city Name   */}
           <div className=" mt-5 flex items-center mx-auto">
             <span className="text-2xl font-bold">
-              {data ? data.name :<p className="text-red-500">City Not Found</p>}
+              {data ? (
+                data.name
+              ) : (
+                <p className="text-red-500">City Not Found</p>
+              )}
             </span>
           </div>
 
