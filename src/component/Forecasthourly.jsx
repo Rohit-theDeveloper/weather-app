@@ -12,8 +12,8 @@ export default function Forecasthourly() {
   return (
   <>
     <div className="mt-5">
-        <h1 className="font-bold lg:text-5xl shadow-md font-mono sm:text-2xl md:text-3xl bg-blak/40">
-          {" "}
+        <h1 className="font-bold lg:text-5xl shadow-md font-mono sm:text-2xl md:text-3xl bg-blak/40 text-2xl">
+          
           Hourly ForeCast
         </h1>
       </div>
